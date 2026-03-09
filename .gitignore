@@ -1,0 +1,10 @@
+tmp
+.trae/
+*/*/__pycache__
+*/__pycache__
+*/*/*/__pycache__
+/TestData/
+/__pycache__/
+/repack_res/config/
+TestData/apk2aab.properties
+TestData/test.properties
